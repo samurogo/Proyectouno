@@ -13,7 +13,6 @@ import kotlinx.coroutines.launch
 
 class HomeViewModel : ViewModel() {
 
-    // Cambia a MovieRepositoryMock o MovieRepositoryImpl según estés usando la API real o mock
     private val repository: MovieRepository = MovieRepositoryMock.getInstance()
 
     private val _popularMovies = MutableStateFlow<List<Movie>>(emptyList())
@@ -117,7 +116,6 @@ class HomeViewModel : ViewModel() {
                 repository.removeFromFavorites(movie.id)
             }
 
-            // Actualizamos TODAS las listas visibles para reflejar el cambio inmediatamente
             val updateFavorite = { m: Movie ->
                 if (m.id == movie.id) m.copy(isFavorite = newFavoriteStatus) else m
             }

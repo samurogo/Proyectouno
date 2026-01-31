@@ -28,10 +28,8 @@ import com.angel.api_externa_28.viewmodel.FavoritesViewModel
 fun FavoritesScreen(
     navController: NavController
 ) {
-    // Obtenemos la instancia del repositorio (la misma que usan los otros ViewModels)
     val repository = MovieRepositoryMock.getInstance()
 
-    // Creamos el ViewModel con una factory que le pasa el repository
     val viewModel: FavoritesViewModel = viewModel(
         factory = object : ViewModelProvider.Factory {
             @Suppress("UNCHECKED_CAST")
@@ -123,7 +121,6 @@ fun FavoritesScreen(
                                 .padding(16.dp),
                             verticalAlignment = Alignment.CenterVertically
                         ) {
-                            // Información de la película
                             Column(
                                 modifier = Modifier.weight(1f)
                             ) {
@@ -145,7 +142,6 @@ fun FavoritesScreen(
                                 )
                             }
 
-                            // Botón para quitar de favoritos
                             IconButton(
                                 onClick = { viewModel.removeFromFavorites(movie.id) }
                             ) {

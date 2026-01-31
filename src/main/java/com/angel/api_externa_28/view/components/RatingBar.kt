@@ -18,7 +18,6 @@ fun RatingBar(
     val emptyStars = maxRating - filledStars
 
     Row(modifier = modifier) {
-        // Estrellas llenas
         repeat(filledStars) {
             Icon(
                 imageVector = Icons.Default.Star,
@@ -27,7 +26,6 @@ fun RatingBar(
             )
         }
 
-        // Estrellas vacías
         repeat(emptyStars) {
             Icon(
                 imageVector = Icons.Default.Star,

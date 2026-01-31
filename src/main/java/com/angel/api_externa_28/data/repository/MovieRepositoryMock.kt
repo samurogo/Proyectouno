@@ -11,7 +11,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 
-class MovieRepositoryMock : MovieRepository {   // Cambia a MovieRepositoryImpl si prefieres
+class MovieRepositoryMock : MovieRepository {  
 
     private val api = ApiClient.movieApi
 

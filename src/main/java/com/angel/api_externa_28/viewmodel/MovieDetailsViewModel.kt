@@ -38,7 +38,6 @@ class MovieDetailsViewModel : ViewModel() {
             _error.value = null
 
             try {
-                // Cargar detalles, créditos y películas similares en paralelo
                 val movieJob = launch { loadMovie(movieId) }
                 val castJob = launch { loadCast(movieId) }
                 val similarJob = launch { loadSimilarMovies(movieId) }

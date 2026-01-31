@@ -20,7 +20,7 @@ import androidx.compose.ui.unit.dp
 import coil.compose.rememberAsyncImagePainter
 import com.angel.api_externa_28.models.Movie
 import com.angel.api_externa_28.utils.Constants
-import com.angel.api_externa_28.utils.formatRating // Importa la función correcta
+import com.angel.api_externa_28.utils.formatRating 
 
 @Composable
 fun MovieCard(
@@ -38,7 +38,6 @@ fun MovieCard(
         elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
     ) {
         Box(modifier = Modifier.fillMaxSize()) {
-            // Imagen del póster
             Image(
                 painter = rememberAsyncImagePainter(
                     model = "${Constants.BASE_IMAGE_URL}${Constants.ImageSize.WIDTH_342}${movie.posterPath}",
@@ -48,7 +47,6 @@ fun MovieCard(
                 contentScale = ContentScale.Crop
             )
 
-            // Gradient overlay
             Box(
                 modifier = Modifier
                     .fillMaxSize()
@@ -57,14 +55,12 @@ fun MovieCard(
                     )
             )
 
-            // Contenido inferior
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
                     .align(Alignment.BottomStart)
                     .padding(8.dp)
             ) {
-                // Título
                 Text(
                     text = movie.title,
                     style = MaterialTheme.typography.bodyLarge.copy(color = Color.White),
@@ -74,7 +70,6 @@ fun MovieCard(
 
                 Spacer(modifier = Modifier.height(4.dp))
 
-                // Rating y año
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween,
@@ -90,7 +85,6 @@ fun MovieCard(
                             modifier = Modifier.size(16.dp)
                         )
                         Spacer(modifier = Modifier.width(4.dp))
-                        // CORRECCIÓN: Usa formatRating(movie.voteAverage) en lugar de movie.voteAverage.formatRating()
                         Text(
                             text = formatRating(movie.voteAverage),
                             style = MaterialTheme.typography.bodySmall.copy(color = Color.White),
@@ -106,7 +100,6 @@ fun MovieCard(
                 }
             }
 
-            // Botón de favoritos
             IconButton(
                 onClick = { onFavoriteClick() },
                 modifier = Modifier
@@ -121,7 +114,6 @@ fun MovieCard(
                 )
             }
 
-            // Rating badge
             Surface(
                 color = MaterialTheme.colorScheme.primary,
                 shape = RoundedCornerShape(4.dp),
@@ -129,7 +121,6 @@ fun MovieCard(
                     .align(Alignment.TopStart)
                     .padding(8.dp)
             ) {
-                // CORRECCIÓN: Usa formatRating(movie.voteAverage) en lugar de movie.voteAverage.formatRating()
                 Text(
                     text = formatRating(movie.voteAverage),
                     style = MaterialTheme.typography.labelSmall.copy(color = Color.White),

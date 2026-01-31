@@ -22,7 +22,7 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
-import com.angel.api_externa_28.utils.formatRating // Importa la función correcta
+import com.angel.api_externa_28.utils.formatRating
 import com.angel.api_externa_28.view.components.ErrorView
 import com.angel.api_externa_28.view.components.LoadingIndicator
 import com.angel.api_externa_28.viewmodel.SearchViewModel
@@ -170,7 +170,6 @@ fun SearchScreen(
                                 .padding(16.dp),
                             verticalAlignment = Alignment.CenterVertically
                         ) {
-                            // Información de la película
                             Column(
                                 modifier = Modifier.weight(1f)
                             ) {
@@ -193,7 +192,6 @@ fun SearchScreen(
 
                                 Spacer(modifier = Modifier.height(4.dp))
 
-                                // Rating
                                 Row(
                                     verticalAlignment = Alignment.CenterVertically
                                 ) {
@@ -204,7 +202,6 @@ fun SearchScreen(
                                         modifier = Modifier.size(16.dp)
                                     )
                                     Spacer(modifier = Modifier.width(4.dp))
-                                    // CORRECCIÓN: Usa formatRating(movie.voteAverage) en lugar de movie.voteAverage.formatRating()
                                     Text(
                                         text = formatRating(movie.voteAverage),
                                         style = MaterialTheme.typography.bodySmall
@@ -212,7 +209,6 @@ fun SearchScreen(
                                 }
                             }
 
-                            // Año
                             Text(
                                 text = movie.releaseDate?.take(4) ?: "N/A",
                                 style = MaterialTheme.typography.labelMedium,

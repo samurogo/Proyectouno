@@ -42,7 +42,7 @@ class SearchViewModel : ViewModel() {
     private fun performSearch(query: String) {
         searchJob?.cancel()
         searchJob = viewModelScope.launch {
-            delay(500) // Debounce
+            delay(500)
             _isLoading.value = true
             _error.value = null
 

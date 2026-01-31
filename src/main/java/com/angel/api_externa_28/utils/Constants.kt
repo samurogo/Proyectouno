@@ -4,7 +4,6 @@ object Constants {
     const val BASE_URL = "https://api.themoviedb.org/3/"
     const val BASE_IMAGE_URL = "https://image.tmdb.org/t/p/"
 
-    // ← Aquí pon tu clave real
     const val API_KEY = "0fc0e45c79159b89bfa6752d7f53c9c2"
 
     object ImageSize {

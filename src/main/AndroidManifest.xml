@@ -2,9 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- Permiso para acceso a internet -->
     <uses-permission android:name="android.permission.INTERNET" />
-    <!-- Permiso para acceso a red (opcional pero recomendado) -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
     <application

@@ -60,7 +60,6 @@ fun String?.toFullImageUrl(size: String = Constants.ImageSize.WIDTH_500): String
     }
 }
 
-// CAMBIA: Convierte estas funciones de extensión en funciones normales
 fun formatRating(rating: Double): String {
     return String.format("%.1f", rating)
 }

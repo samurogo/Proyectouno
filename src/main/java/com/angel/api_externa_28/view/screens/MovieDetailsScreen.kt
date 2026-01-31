@@ -105,14 +105,12 @@ fun MovieDetailsScreen(
                     .fillMaxSize()
                     .padding(innerPadding)
             ) {
-                // Header con backdrop
                 item {
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(300.dp)
                     ) {
-                        // Imagen de fondo
                         Image(
                             painter = rememberAsyncImagePainter(
                                 model = "${Constants.BASE_IMAGE_URL}${Constants.ImageSize.WIDTH_780}${movie?.backdropPath}",
@@ -122,7 +120,6 @@ fun MovieDetailsScreen(
                             contentScale = ContentScale.Crop
                         )
 
-                        // Poster y título
                         Row(
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -130,7 +127,6 @@ fun MovieDetailsScreen(
                                 .padding(16.dp),
                             verticalAlignment = Alignment.Bottom
                         ) {
-                            // Poster
                             Image(
                                 painter = rememberAsyncImagePainter(
                                     model = "${Constants.BASE_IMAGE_URL}${Constants.ImageSize.WIDTH_342}${movie?.posterPath}",
@@ -145,7 +141,6 @@ fun MovieDetailsScreen(
 
                             Spacer(modifier = Modifier.width(16.dp))
 
-                            // Información
                             Column(
                                 modifier = Modifier.weight(1f)
                             ) {
@@ -160,7 +155,6 @@ fun MovieDetailsScreen(
 
                                 Spacer(modifier = Modifier.height(8.dp))
 
-                                // Rating
                                 Row(
                                     verticalAlignment = Alignment.CenterVertically
                                 ) {
@@ -179,7 +173,6 @@ fun MovieDetailsScreen(
 
                                 Spacer(modifier = Modifier.height(8.dp))
 
-                                // Año y duración
                                 Text(
                                     text = "${movie?.releaseDate?.take(4) ?: "N/A"} • ${toRuntimeString(movie?.runtime)}",
                                     style = MaterialTheme.typography.bodyMedium,
@@ -190,7 +183,6 @@ fun MovieDetailsScreen(
                     }
                 }
 
-                // Sinopsis
                 item {
                     Column(
                         modifier = Modifier.padding(16.dp)

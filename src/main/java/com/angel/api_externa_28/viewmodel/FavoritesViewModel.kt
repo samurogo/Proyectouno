@@ -13,11 +13,10 @@ class FavoritesViewModel(
     private val repository: MovieRepository
 ) : ViewModel() {
 
-    // Convertimos el Flow a StateFlow de forma segura
     val favoriteMovies: StateFlow<List<Movie>> = repository.getFavoriteMovies()
         .stateIn(
             scope = viewModelScope,
-            started = SharingStarted.WhileSubscribed(5000), // se mantiene vivo 5s después de que nadie lo observe
+            started = SharingStarted.WhileSubscribed(5000),
             initialValue = emptyList()
         )
 

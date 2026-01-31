@@ -81,8 +81,6 @@ fun HomeScreen(
                     .padding(innerPadding),
                 verticalArrangement = Arrangement.spacedBy(24.dp)
             ) {
-                // Géneros
-                // Géneros
                 item {
                     Text(
                         text = "Géneros",
@@ -91,13 +89,11 @@ fun HomeScreen(
                     )
                     Spacer(modifier = Modifier.height(8.dp))
 
-                    // Usa FlowRow en lugar de LazyRow dentro de LazyColumn
                     FlowRow(
                         modifier = Modifier.padding(horizontal = 16.dp),
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
                         verticalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
-                        // Chip para "Todos"
                         AssistChip(
                             onClick = { viewModel.selectGenre(null) },
                             label = { Text("Todos") },
@@ -113,7 +109,6 @@ fun HomeScreen(
                             )
                         )
 
-                        // Chips de géneros
                         genres.forEach { genre ->
                             GenreChip(
                                 genre = genre,
@@ -124,7 +119,6 @@ fun HomeScreen(
                     }
                 }
 
-                // Si hay género seleccionado, mostrar películas filtradas
                 if (selectedGenre != null) {
                     item {
                         Text(
@@ -159,7 +153,6 @@ fun HomeScreen(
                         }
                     }
                 } else {
-                    // Populares
                     item {
                         Text(
                             text = "Populares",
@@ -192,8 +185,6 @@ fun HomeScreen(
                             )
                         }
                     }
-
-                    // Mejor valoradas
                     item {
                         Text(
                             text = "Mejor Valoradas",
@@ -227,7 +218,6 @@ fun HomeScreen(
                         }
                     }
 
-                    // Próximos estrenos
                     item {
                         Text(
                             text = "Próximos Estrenos",
