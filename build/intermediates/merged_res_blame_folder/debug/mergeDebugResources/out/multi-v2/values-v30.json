@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.angel.api_externa_28.app-mergeDebugResources-39:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\samro\\.gradle\\caches\\8.11.1\\transforms\\89c7b6617471cc7275b56b5c8f3153d7\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

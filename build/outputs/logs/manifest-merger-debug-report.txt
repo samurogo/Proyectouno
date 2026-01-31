@@ -1,0 +1,399 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:2:1-35:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\8e3d9b363b9d760009751c5d70decb29\transformed\navigation-common-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\0c0d6975a473abb6f5e1d02dc52f7a9b\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\3e6c925ef3295c11da073acfb6282bba\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\39b14b9b9560ed2d8618f966e27e6faa\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\62800e19a6feea1705a2ffac98d52154\transformed\navigation-compose-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\8c8c277fcf8e7b92c4b377ef9840a267\transformed\navigationevent\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\41ace1f25cf4d285a167a2d06353e59c\transformed\navigationevent-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\89c7b6617471cc7275b56b5c8f3153d7\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\afc1f34d967cc8909c3c1fd364211f1a\transformed\coil-compose-2.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\29c6f2ee8e9104872223cf69ebc9b386\transformed\coil-compose-base-2.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\c63d5bee7ea7f434140d06b5bd094133\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:17:1-23:12
+MERGED from [io.coil-kt:coil:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\008a1b35048347e9665fb5f0384ce56d\transformed\coil-2.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\34b99b9a3a6d03250029e8d774da5e11\transformed\coil-base-2.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\16238480c5d2db06d64ae11dfea744da\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\b1607e0bede41b3ef5dcf74e3724bbe9\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\a0da1d96d44b3272f29e552c16d5954d\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\6de88ea743478e55d8a0193690063afa\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\2fc26c30c2fc939a0641e8f1b8e351db\transformed\ui-tooling-data\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\da93e4d96fc1ecdba97d27159ee59688\transformed\ui-tooling-preview\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf6a5e1418d16e667341c9536a477e0\transformed\ui-tooling\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.7.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\56f3c5f2abc05f187325699b677a3f41\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\075dee8d1fe53ef6dab761668ae36d61\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\d1dcab9027c7d24ebdf03cfc132cfbdc\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c22e5f4f2fa4e14c357f82483af9b5a\transformed\foundation-layout\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\be482745853b7839cc8ddf31258de8cd\transformed\animation-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\1c6c78675b1e43c0efeede7468cf75fc\transformed\animation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\abb5230ceb462c9b7ba7f22fb090ffe3\transformed\ui-util\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\e1e2766d1d9a0e51f37a756611485606\transformed\ui-unit\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\eecf8e0c0a884a2f91f1ce2bd8b155b9\transformed\ui-text\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\4642c23f2cb2ed31e6656b9763879b0c\transformed\ui-geometry\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c27926fa9b896a0e23d079d39028126\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\3222e20c9abd6609bddde27953091826\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\ef32933912e98b75fe409e9058f804d7\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8a5317373aab6d38806657f40a7859f9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\92e9f1f6d510d00e0f6e025aeddbbe85\transformed\lifecycle-livedata-core-2.10.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\3cc576237ba4d14f12226810f5c4c6c6\transformed\lifecycle-viewmodel-ktx-2.10.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\07699a366fa798e8d925b2e16b76c0ee\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9472c23c6ce4aec68853754a8e7b92a8\transformed\lifecycle-viewmodel\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9f6d1eb158336b23920365fba7d5316a\transformed\runtime-annotation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\02622d6fff9c53a8d2a28aea242a1501\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\e6b5aeb9820f9affcd4808d660f2b282\transformed\savedstate\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf099befed37128c9b1f50bc22c0b0d\transformed\savedstate-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\ea89fcdc519c289202ae6314323dda01\transformed\runtime\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\a2e50c3c5cc241be813521b682ef690b\transformed\runtime-saveable\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\e2895693c537102451de4420e3bd45ef\transformed\lifecycle-runtime-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8002a15a4868de41c3c8bef14f20453f\transformed\lifecycle-runtime\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\604b92a38941102b952303ebe83362c7\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\a30365faa82335e017779883b9ebeca3\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\04fbb4553b73324bf01dddc412ca7473\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\2efd7ad255cc21907b164a7f3c8f4b23\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.12.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\3948597e50b32d135e2d6dcc3174abed\transformed\activity-ktx-1.12.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.12.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\6ba650e4ac3dc411c4e4f2877d5cc505\transformed\activity-1.12.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.12.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\cac427787e2e9659150d5eb2252e750b\transformed\activity-compose-1.12.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\bf27a32a8bc8de9f53bc9ccbdb34a898\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\49ef5013deb01e273739b9773e8886a4\transformed\core-ktx-1.17.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\07d3446b88184037a64d3e15131773dc\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\5e9cbb7351935d7a96ce6854f8d2c856\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\a67da4103b7d28eaff9c5ff82fbc3cc7\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\b9475d2a294304a1dd653993de56e80f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\c2189998a2ca6a6edefcb422a6951417\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\c874699874c305c820038b6eaee302aa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\c952f4a31a105393ae9e3139df1143b5\transformed\exifinterface-1.3.7\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\857046d12163939ecb7e1d695b4052f3\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:8:22-76
+application
+ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:10:5-33:19
+INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:10:5-33:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf6a5e1418d16e667341c9536a477e0\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf6a5e1418d16e667341c9536a477e0\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c27926fa9b896a0e23d079d39028126\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c27926fa9b896a0e23d079d39028126\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8a5317373aab6d38806657f40a7859f9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8a5317373aab6d38806657f40a7859f9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\b9475d2a294304a1dd653993de56e80f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\b9475d2a294304a1dd653993de56e80f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\c874699874c305c820038b6eaee302aa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\c874699874c305c820038b6eaee302aa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:17:9-35
+	android:label
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:15:9-41
+	android:fullBackupContent
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:13:9-54
+	android:roundIcon
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:16:9-54
+	tools:targetApi
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:20:9-29
+	android:icon
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:14:9-43
+	android:allowBackup
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:11:9-35
+	android:theme
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:18:9-50
+	android:dataExtractionRules
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:12:9-65
+	android:usesCleartextTraffic
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:19:9-44
+activity#com.angel.api_externa_28.MainActivity
+ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:22:9-32:20
+	android:label
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:25:13-45
+	android:windowSoftInputMode
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:27:13-55
+	android:exported
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:24:13-36
+	android:theme
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:26:13-54
+	android:name
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:23:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:28:13-31:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:29:17-69
+	android:name
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:29:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:30:17-77
+	android:name
+		ADDED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml:30:27-74
+uses-sdk
+INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\8e3d9b363b9d760009751c5d70decb29\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\8e3d9b363b9d760009751c5d70decb29\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\0c0d6975a473abb6f5e1d02dc52f7a9b\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\0c0d6975a473abb6f5e1d02dc52f7a9b\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\3e6c925ef3295c11da073acfb6282bba\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\3e6c925ef3295c11da073acfb6282bba\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\39b14b9b9560ed2d8618f966e27e6faa\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\39b14b9b9560ed2d8618f966e27e6faa\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\62800e19a6feea1705a2ffac98d52154\transformed\navigation-compose-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\62800e19a6feea1705a2ffac98d52154\transformed\navigation-compose-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\8c8c277fcf8e7b92c4b377ef9840a267\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\8c8c277fcf8e7b92c4b377ef9840a267\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\41ace1f25cf4d285a167a2d06353e59c\transformed\navigationevent-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\41ace1f25cf4d285a167a2d06353e59c\transformed\navigationevent-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\89c7b6617471cc7275b56b5c8f3153d7\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\89c7b6617471cc7275b56b5c8f3153d7\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\afc1f34d967cc8909c3c1fd364211f1a\transformed\coil-compose-2.6.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\afc1f34d967cc8909c3c1fd364211f1a\transformed\coil-compose-2.6.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\29c6f2ee8e9104872223cf69ebc9b386\transformed\coil-compose-base-2.6.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\29c6f2ee8e9104872223cf69ebc9b386\transformed\coil-compose-base-2.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\c63d5bee7ea7f434140d06b5bd094133\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\c63d5bee7ea7f434140d06b5bd094133\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [io.coil-kt:coil:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\008a1b35048347e9665fb5f0384ce56d\transformed\coil-2.6.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\008a1b35048347e9665fb5f0384ce56d\transformed\coil-2.6.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\34b99b9a3a6d03250029e8d774da5e11\transformed\coil-base-2.6.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\34b99b9a3a6d03250029e8d774da5e11\transformed\coil-base-2.6.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\16238480c5d2db06d64ae11dfea744da\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\16238480c5d2db06d64ae11dfea744da\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\b1607e0bede41b3ef5dcf74e3724bbe9\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\b1607e0bede41b3ef5dcf74e3724bbe9\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\a0da1d96d44b3272f29e552c16d5954d\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\a0da1d96d44b3272f29e552c16d5954d\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\6de88ea743478e55d8a0193690063afa\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\6de88ea743478e55d8a0193690063afa\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\2fc26c30c2fc939a0641e8f1b8e351db\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\2fc26c30c2fc939a0641e8f1b8e351db\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\da93e4d96fc1ecdba97d27159ee59688\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\da93e4d96fc1ecdba97d27159ee59688\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf6a5e1418d16e667341c9536a477e0\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf6a5e1418d16e667341c9536a477e0\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\56f3c5f2abc05f187325699b677a3f41\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\56f3c5f2abc05f187325699b677a3f41\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\075dee8d1fe53ef6dab761668ae36d61\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\075dee8d1fe53ef6dab761668ae36d61\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\d1dcab9027c7d24ebdf03cfc132cfbdc\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\d1dcab9027c7d24ebdf03cfc132cfbdc\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c22e5f4f2fa4e14c357f82483af9b5a\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c22e5f4f2fa4e14c357f82483af9b5a\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\be482745853b7839cc8ddf31258de8cd\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\be482745853b7839cc8ddf31258de8cd\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\1c6c78675b1e43c0efeede7468cf75fc\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\1c6c78675b1e43c0efeede7468cf75fc\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\abb5230ceb462c9b7ba7f22fb090ffe3\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\abb5230ceb462c9b7ba7f22fb090ffe3\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\e1e2766d1d9a0e51f37a756611485606\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\e1e2766d1d9a0e51f37a756611485606\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\eecf8e0c0a884a2f91f1ce2bd8b155b9\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\eecf8e0c0a884a2f91f1ce2bd8b155b9\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\4642c23f2cb2ed31e6656b9763879b0c\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\4642c23f2cb2ed31e6656b9763879b0c\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c27926fa9b896a0e23d079d39028126\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c27926fa9b896a0e23d079d39028126\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\3222e20c9abd6609bddde27953091826\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\3222e20c9abd6609bddde27953091826\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\ef32933912e98b75fe409e9058f804d7\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\ef32933912e98b75fe409e9058f804d7\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8a5317373aab6d38806657f40a7859f9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8a5317373aab6d38806657f40a7859f9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\92e9f1f6d510d00e0f6e025aeddbbe85\transformed\lifecycle-livedata-core-2.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\92e9f1f6d510d00e0f6e025aeddbbe85\transformed\lifecycle-livedata-core-2.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\3cc576237ba4d14f12226810f5c4c6c6\transformed\lifecycle-viewmodel-ktx-2.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\3cc576237ba4d14f12226810f5c4c6c6\transformed\lifecycle-viewmodel-ktx-2.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\07699a366fa798e8d925b2e16b76c0ee\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\07699a366fa798e8d925b2e16b76c0ee\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9472c23c6ce4aec68853754a8e7b92a8\transformed\lifecycle-viewmodel\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9472c23c6ce4aec68853754a8e7b92a8\transformed\lifecycle-viewmodel\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9f6d1eb158336b23920365fba7d5316a\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9f6d1eb158336b23920365fba7d5316a\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\02622d6fff9c53a8d2a28aea242a1501\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\02622d6fff9c53a8d2a28aea242a1501\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\e6b5aeb9820f9affcd4808d660f2b282\transformed\savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\e6b5aeb9820f9affcd4808d660f2b282\transformed\savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf099befed37128c9b1f50bc22c0b0d\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf099befed37128c9b1f50bc22c0b0d\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\ea89fcdc519c289202ae6314323dda01\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\ea89fcdc519c289202ae6314323dda01\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\a2e50c3c5cc241be813521b682ef690b\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\a2e50c3c5cc241be813521b682ef690b\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\e2895693c537102451de4420e3bd45ef\transformed\lifecycle-runtime-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\e2895693c537102451de4420e3bd45ef\transformed\lifecycle-runtime-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8002a15a4868de41c3c8bef14f20453f\transformed\lifecycle-runtime\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8002a15a4868de41c3c8bef14f20453f\transformed\lifecycle-runtime\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\604b92a38941102b952303ebe83362c7\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\604b92a38941102b952303ebe83362c7\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\a30365faa82335e017779883b9ebeca3\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\a30365faa82335e017779883b9ebeca3\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\04fbb4553b73324bf01dddc412ca7473\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\04fbb4553b73324bf01dddc412ca7473\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\2efd7ad255cc21907b164a7f3c8f4b23\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\2efd7ad255cc21907b164a7f3c8f4b23\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.12.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\3948597e50b32d135e2d6dcc3174abed\transformed\activity-ktx-1.12.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.12.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\3948597e50b32d135e2d6dcc3174abed\transformed\activity-ktx-1.12.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.12.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\6ba650e4ac3dc411c4e4f2877d5cc505\transformed\activity-1.12.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.12.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\6ba650e4ac3dc411c4e4f2877d5cc505\transformed\activity-1.12.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.12.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\cac427787e2e9659150d5eb2252e750b\transformed\activity-compose-1.12.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.12.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\cac427787e2e9659150d5eb2252e750b\transformed\activity-compose-1.12.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\bf27a32a8bc8de9f53bc9ccbdb34a898\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\bf27a32a8bc8de9f53bc9ccbdb34a898\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\49ef5013deb01e273739b9773e8886a4\transformed\core-ktx-1.17.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\49ef5013deb01e273739b9773e8886a4\transformed\core-ktx-1.17.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\07d3446b88184037a64d3e15131773dc\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\07d3446b88184037a64d3e15131773dc\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\5e9cbb7351935d7a96ce6854f8d2c856\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\5e9cbb7351935d7a96ce6854f8d2c856\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\a67da4103b7d28eaff9c5ff82fbc3cc7\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\a67da4103b7d28eaff9c5ff82fbc3cc7\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\b9475d2a294304a1dd653993de56e80f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\b9475d2a294304a1dd653993de56e80f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\c2189998a2ca6a6edefcb422a6951417\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\c2189998a2ca6a6edefcb422a6951417\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\c874699874c305c820038b6eaee302aa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\c874699874c305c820038b6eaee302aa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\c952f4a31a105393ae9e3139df1143b5\transformed\exifinterface-1.3.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\samro\.gradle\caches\8.11.1\transforms\c952f4a31a105393ae9e3139df1143b5\transformed\exifinterface-1.3.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\857046d12163939ecb7e1d695b4052f3\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\857046d12163939ecb7e1d695b4052f3\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\samro\OneDrive\Escritorio\Apiexterna28\app\src\main\AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf6a5e1418d16e667341c9536a477e0\transformed\ui-tooling\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf6a5e1418d16e667341c9536a477e0\transformed\ui-tooling\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\5bf6a5e1418d16e667341c9536a477e0\transformed\ui-tooling\AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c27926fa9b896a0e23d079d39028126\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c27926fa9b896a0e23d079d39028126\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c27926fa9b896a0e23d079d39028126\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\samro\.gradle\caches\8.11.1\transforms\9c27926fa9b896a0e23d079d39028126\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8a5317373aab6d38806657f40a7859f9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8a5317373aab6d38806657f40a7859f9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\b9475d2a294304a1dd653993de56e80f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\samro\.gradle\caches\8.11.1\transforms\b9475d2a294304a1dd653993de56e80f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\40ec9cda6ed05bc1acc7ee817ac54375\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+permission#com.angel.api_externa_28.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+uses-permission#com.angel.api_externa_28.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\fa49704d2c842fecd4b39e0c7afbec41\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8a5317373aab6d38806657f40a7859f9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8a5317373aab6d38806657f40a7859f9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\8a5317373aab6d38806657f40a7859f9\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\samro\.gradle\caches\8.11.1\transforms\9405c5784744fb9146972e0ad7a172db\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
